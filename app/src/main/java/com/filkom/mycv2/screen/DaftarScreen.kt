@@ -79,7 +79,6 @@ fun DaftarScreen(
 @Preview(showBackground = true)
 @Composable
 fun DaftarPreview() {
-    // Dummy ViewModel untuk preview (tidak error)
     val dummyViewModel = UserViewModel().apply {
         setUser("225150400111000", "Nabil Athaya", "nabil@gmail.com", "Malang")
     }
